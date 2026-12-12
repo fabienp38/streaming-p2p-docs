@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.bifV9Ccd.js";var i=JSON.parse(`{"title":"Embedding the player","description":"","frontmatter":{},"headers":[],"relativePath":"embed.md","filePath":"embed.md"}`),a={name:`embed.md`};function o(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",36)]])}var s=n(a,[[`render`,o]]);export{i as __pageData,s as default};
